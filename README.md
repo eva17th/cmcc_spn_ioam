@@ -1,0 +1,2 @@
+# cmcc_spn_ioam
+用于在wireshark解析中国移动SPN网络中MPLS/SR封装报文格式的iOAM字段
