@@ -1,5 +1,3 @@
-# cmcc_spn_ioam
-用于在wireshark解析中国移动SPN网络中MPLS/SR封装报文格式的iOAM字段
 # SPN In-Band OAM（IOAM）Wireshark 插件
 
 依据《中国移动切片分组网（SPN）总体技术要求》**5.4.2.2 报文封装格式**实现的 Wireshark Lua 解析插件，
