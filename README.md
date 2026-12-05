@@ -1,7 +1,7 @@
 # SPN In-Band OAM（IOAM）Wireshark 插件
 
 依据《中国移动切片分组网（SPN）总体技术要求》**5.4.2.2 报文封装格式**实现的 Wireshark Lua 解析插件，
-用于解析 SR-TP / SR-BE 隧道中 MPLS 标签栈后的 IOAM 字段。
+用于解析 MPLS/ SR 环境中 MPLS 标签栈后的 IOAM 字段。
 
 - 插件文件：`spn_ioam.lua`
 - 已验证环境：Wireshark / TShark **4.6.7**（Lua 5.4.6），Windows 11
